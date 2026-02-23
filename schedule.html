@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Schedule | YogNow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🧘</div>
+        <span>YogNow</span>
+      </a>
+      <div class="nav-links">
+        <a href="classes.html">Classes</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="schedule.html" class="active">Schedule</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="pricing.html" class="btn btn-secondary btn-sm">Log In</a>
+        <a href="pricing.html" class="btn btn-primary btn-sm nav-cta">Start Free Trial</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">&times;</button>
+    <a href="classes.html">Classes</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="teach.html">Teach With Us</a>
+    <a href="pricing.html" class="btn btn-primary">Start Free Trial</a>
+  </div>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <span class="section-label">Live Schedule</span>
+      <h1 class="section-title">Today's Live Schedule</h1>
+      <p class="section-subtitle">Join live classes happening around the clock. Find your perfect session and practice with teachers from across the globe.</p>
+    </div>
+  </section>
+
+  <!-- Schedule Section -->
+  <section class="section section-white">
+    <div class="container">
+
+      <!-- Timezone Selector -->
+      <div style="display:flex; align-items:center; gap:16px; margin-bottom:24px; flex-wrap:wrap;">
+        <label for="timezone" style="font-weight:600; font-size:0.9rem;">Timezone:</label>
+        <select id="timezone" style="padding:10px 18px; border:1px solid var(--border); border-radius:var(--radius-md); font-size:0.9rem; background:#fff; min-width:240px;">
+          <option value="EST">Eastern Time (EST / UTC-5)</option>
+          <option value="CST">Central Time (CST / UTC-6)</option>
+          <option value="MST">Mountain Time (MST / UTC-7)</option>
+          <option value="PST">Pacific Time (PST / UTC-8)</option>
+          <option value="GMT">Greenwich Mean Time (GMT / UTC+0)</option>
+          <option value="IST" selected>India Standard Time (IST / UTC+5:30)</option>
+          <option value="AEST">Australian Eastern (AEST / UTC+10)</option>
+          <option value="JST">Japan Standard Time (JST / UTC+9)</option>
+        </select>
+        <span class="live-indicator"><span class="live-dot"></span> 3 classes live now</span>
+      </div>
+
+      <!-- Day Tabs -->
+      <div class="schedule-filters">
+        <button class="filter-btn active">Mon</button>
+        <button class="filter-btn">Tue</button>
+        <button class="filter-btn">Wed</button>
+        <button class="filter-btn">Thu</button>
+        <button class="filter-btn">Fri</button>
+        <button class="filter-btn">Sat</button>
+        <button class="filter-btn">Sun</button>
+      </div>
+
+      <!-- Schedule List -->
+      <div class="schedule-grid">
+
+        <div class="schedule-item fade-up">
+          <div class="schedule-time">
+            6:00 AM
+            <span>60 min</span>
+          </div>
+          <div class="schedule-info">
+            <h4>Morning Hatha Flow</h4>
+            <p>with Hema Raoot</p>
+          </div>
+          <div class="schedule-meta">
+            <span>🟢 Beginner</span>
+            <span>👥 12 / 20 spots</span>
+          </div>
+          <a href="#" class="btn btn-primary btn-sm">Join</a>
+        </div>
+
+        <div class="schedule-item fade-up">
+          <div class="schedule-time">
+            7:30 AM
+            <span>50 min</span>
+          </div>
+          <div class="schedule-info">
+            <h4>Power Vinyasa</h4>
+            <p>with Sarah Mitchell</p>
+          </div>
+          <div class="schedule-meta">
+            <span>🔴 Advanced</span>
+            <span>👥 8 / 15 spots</span>
+          </div>
+          <a href="#" class="btn btn-primary btn-sm">Join</a>
+        </div>
+
+        <div class="schedule-item fade-up" style="border-color: var(--success); background: rgba(16,185,129,0.03);">
+          <div class="schedule-time" style="color: var(--success);">
+            9:00 AM
+            <span>30 min &bull; LIVE NOW</span>
+          </div>
+          <div class="schedule-info">
+            <h4>Guided Meditation 🔴</h4>
+            <p>with David Chen</p>
+          </div>
+          <div class="schedule-meta">
+            <span>🟢 All Levels</span>
+            <span>👥 18 / 25 spots</span>
+          </div>
+          <a href="#" class="btn btn-accent btn-sm">Join Now</a>
+        </div>
+
+        <div class="schedule-item fade-up">
+          <div class="schedule-time">
+            10:30 AM
+            <span>45 min</span>
+          </div>
+          <div class="schedule-info">
+            <h4>Prenatal Yoga</h4>
+            <p>with Emma Thompson</p>
+          </div>
+          <div class="schedule-meta">
+            <span>🟢 All Levels</span>
+            <span>👥 5 / 10 spots</span>
+          </div>
+          <a href="#" class="btn btn-primary btn-sm">Join</a>
+        </div>
+
+        <div class="schedule-item fade-up" style="border-color: var(--success); background: rgba(16,185,129,0.03);">
+          <div class="schedule-time" style="color: var(--success);">
+            12:00 PM
+            <span>60 min &bull; LIVE NOW</span>
+          </div>
+          <div class="schedule-info">
+            <h4>Ashtanga Primary Series 🔴</h4>
+            <p>with Arjun Nair</p>
+          </div>
+          <div class="schedule-meta">
+            <span>🔴 Advanced</span>
+            <span>👥 10 / 15 spots</span>
+          </div>
+          <a href="#" class="btn btn-accent btn-sm">Join Now</a>
+        </div>
+
+        <div class="schedule-item fade-up">
+          <div class="schedule-time">
+            2:00 PM
+            <span>60 min</span>
+          </div>
+          <div class="schedule-info">
+            <h4>Kundalini Awakening</h4>
+            <p>with Priya Sharma</p>
+          </div>
+          <div class="schedule-meta">
+            <span>🟡 Intermediate</span>
+            <span>👥 7 / 20 spots</span>
+          </div>
+          <a href="#" class="btn btn-primary btn-sm">Join</a>
+        </div>
+
+        <div class="schedule-item fade-up">
+          <div class="schedule-time">
+            4:00 PM
+            <span>30 min</span>
+          </div>
+          <div class="schedule-info">
+            <h4>Kids Yoga Adventure</h4>
+            <p>with Sophie Williams</p>
+          </div>
+          <div class="schedule-meta">
+            <span>🟢 Beginner</span>
+            <span>👥 6 / 12 spots</span>
+          </div>
+          <a href="#" class="btn btn-primary btn-sm">Join</a>
+        </div>
+
+        <div class="schedule-item fade-up" style="border-color: var(--success); background: rgba(16,185,129,0.03);">
+          <div class="schedule-time" style="color: var(--success);">
+            6:00 PM
+            <span>50 min &bull; LIVE NOW</span>
+          </div>
+          <div class="schedule-info">
+            <h4>Evening Vinyasa Flow 🔴</h4>
+            <p>with Sarah Mitchell</p>
+          </div>
+          <div class="schedule-meta">
+            <span>🟡 Intermediate</span>
+            <span>👥 14 / 20 spots</span>
+          </div>
+          <a href="#" class="btn btn-accent btn-sm">Join Now</a>
+        </div>
+
+        <div class="schedule-item fade-up">
+          <div class="schedule-time">
+            8:00 PM
+            <span>60 min</span>
+          </div>
+          <div class="schedule-info">
+            <h4>Yin & Restore</h4>
+            <p>with Oliver James</p>
+          </div>
+          <div class="schedule-meta">
+            <span>🟢 All Levels</span>
+            <span>👥 9 / 20 spots</span>
+          </div>
+          <a href="#" class="btn btn-primary btn-sm">Join</a>
+        </div>
+
+        <div class="schedule-item fade-up">
+          <div class="schedule-time">
+            10:00 PM
+            <span>30 min</span>
+          </div>
+          <div class="schedule-info">
+            <h4>Bedtime Meditation</h4>
+            <p>with Hema Raoot</p>
+          </div>
+          <div class="schedule-meta">
+            <span>🟢 All Levels</span>
+            <span>👥 3 / 25 spots</span>
+          </div>
+          <a href="#" class="btn btn-primary btn-sm">Join</a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Private Session CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Can't Find a Time That Works?</h2>
+      <p>Book a private 1-on-1 session with any teacher at a time that fits your schedule perfectly.</p>
+      <div class="cta-buttons">
+        <a href="teachers.html" class="btn btn-white btn-lg">Book a Private Session</a>
+        <a href="pricing.html" class="btn btn-accent btn-lg">View Plans</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🧘</div>
+            <span>YogNow</span>
+          </a>
+          <p>Your Mat. Your Time. Your Teacher. Connecting you with world-class yoga teachers for live sessions, anytime, anywhere.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Platform</h5>
+          <a href="classes.html">Classes</a>
+          <a href="teachers.html">Teachers</a>
+          <a href="schedule.html">Live Schedule</a>
+          <a href="pricing.html">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="about.html">About Us</a>
+          <a href="teach.html">Teach With Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Support</h5>
+          <a href="contact.html">Help Center</a>
+          <a href="contact.html">FAQ</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 YogNow. All rights reserved. Founded by Hema Raoot.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Facebook">📘</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

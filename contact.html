@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | YogNow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🧘</div>
+        <span>YogNow</span>
+      </a>
+      <div class="nav-links">
+        <a href="classes.html">Classes</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="pricing.html" class="btn btn-secondary btn-sm">Log In</a>
+        <a href="pricing.html" class="btn btn-primary btn-sm nav-cta">Start Free Trial</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">&times;</button>
+    <a href="classes.html">Classes</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="teach.html">Teach With Us</a>
+    <a href="pricing.html" class="btn btn-primary">Start Free Trial</a>
+  </div>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <span class="section-label">Contact</span>
+      <h1 class="section-title">Get In Touch</h1>
+      <p class="section-subtitle">Have a question, feedback, or just want to say hello? We would love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- Contact Form & Info -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Form -->
+        <div>
+          <h3 style="margin-bottom:8px;">Send Us a Message</h3>
+          <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:32px;">Fill out the form and our team will get back to you within 24 hours.</p>
+
+          <form onsubmit="event.preventDefault(); alert('Thank you for your message! We will get back to you within 24 hours.');">
+            <div class="form-group">
+              <label for="contactName">Full Name</label>
+              <input type="text" id="contactName" placeholder="Your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <select id="contactSubject" required>
+                <option value="">Select a subject</option>
+                <option value="general">General Inquiry</option>
+                <option value="support">Technical Support</option>
+                <option value="billing">Billing & Payments</option>
+                <option value="teaching">Teaching Opportunities</option>
+                <option value="partnership">Partnership Inquiry</option>
+                <option value="feedback">Feedback</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" rows="5" placeholder="How can we help you?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Contact Info Card -->
+        <div>
+          <div class="contact-info-card">
+            <h3 style="margin-bottom:32px; font-size:1.3rem;">Contact Information</h3>
+
+            <div class="contact-info-item">
+              <div class="icon">📧</div>
+              <div>
+                <h5>Email Us</h5>
+                <p>hello@yognow.com</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="icon">📞</div>
+              <div>
+                <h5>Call Us</h5>
+                <p>+1-888-YOG-NOW1</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="icon">🕐</div>
+              <div>
+                <h5>Support Hours</h5>
+                <p>24/7 - We are always here for you</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="icon">📍</div>
+              <div>
+                <h5>Headquarters</h5>
+                <p>Serving yogis globally from India</p>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div style="margin-top:40px; padding-top:24px; border-top:1px solid rgba(255,255,255,0.1);">
+              <h5 style="font-size:0.85rem; margin-bottom:16px;">Follow Us</h5>
+              <div class="footer-social">
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="YouTube">▶️</a>
+                <a href="#" aria-label="Twitter">🐦</a>
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="LinkedIn">💼</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section section-gray">
+    <div class="container text-center">
+      <span class="section-label">Quick Answers</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How do I get started with YogNow?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Getting started is easy! Sign up for a free 7-day trial, browse our class schedule, and join any live session that catches your eye. No credit card required.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What technology do I need for live classes?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              You need a device with a camera (smartphone, tablet, or laptop), a stable internet connection, and a yoga mat. Our platform works on all modern browsers and devices.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I choose my preferred teacher?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Absolutely! Browse our teacher profiles, read reviews from other students, and book classes with the teacher that resonates with you. You can also book private 1-on-1 sessions.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How do I become a teacher on YogNow?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Visit our <a href="teach.html" style="color:var(--primary); text-decoration:underline;">Teach With Us</a> page to learn about requirements and submit your application. We review applications within 48 hours.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is your refund policy?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              We offer a 30-day money-back guarantee on all paid plans. If you are not satisfied, contact us and we will process a full refund, no questions asked.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you offer corporate or group rates?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes! We offer special pricing for corporate teams, studios, and organizations. Contact us at hello@yognow.com with your requirements and we will create a custom plan for you.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🧘</div>
+            <span>YogNow</span>
+          </a>
+          <p>Your Mat. Your Time. Your Teacher. Connecting you with world-class yoga teachers for live sessions, anytime, anywhere.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Platform</h5>
+          <a href="classes.html">Classes</a>
+          <a href="teachers.html">Teachers</a>
+          <a href="schedule.html">Live Schedule</a>
+          <a href="pricing.html">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="about.html">About Us</a>
+          <a href="teach.html">Teach With Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Support</h5>
+          <a href="contact.html">Help Center</a>
+          <a href="contact.html">FAQ</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 YogNow. All rights reserved. Founded by Hema Raoot.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Facebook">📘</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

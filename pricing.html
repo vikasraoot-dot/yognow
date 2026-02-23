@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing | YogNow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🧘</div>
+        <span>YogNow</span>
+      </a>
+      <div class="nav-links">
+        <a href="classes.html">Classes</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="pricing.html" class="active">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="pricing.html" class="btn btn-secondary btn-sm">Log In</a>
+        <a href="pricing.html" class="btn btn-primary btn-sm nav-cta">Start Free Trial</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">&times;</button>
+    <a href="classes.html">Classes</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="teach.html">Teach With Us</a>
+    <a href="pricing.html" class="btn btn-primary">Start Free Trial</a>
+  </div>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <span class="section-label">Pricing</span>
+      <h1 class="section-title">Simple, Transparent Pricing</h1>
+      <p class="section-subtitle">No hidden fees. No long-term contracts. Start free and upgrade when you are ready.</p>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="section section-white">
+    <div class="container text-center">
+
+      <!-- Toggle -->
+      <div style="display:inline-flex; align-items:center; gap:16px; background:#F3F4F6; padding:6px; border-radius:var(--radius-xl); margin-bottom:16px;">
+        <button class="filter-btn active" id="monthlyBtn" onclick="setPricing('monthly')">Monthly</button>
+        <button class="filter-btn" id="annualBtn" onclick="setPricing('annual')">Annual <span style="color:var(--success); font-weight:700; font-size:0.78rem; margin-left:4px;">Save 20%</span></button>
+      </div>
+
+      <!-- Money-back guarantee -->
+      <p style="color:var(--success); font-size:0.88rem; font-weight:600; margin-bottom:8px;">🛡️ 30-Day Money-Back Guarantee</p>
+
+      <div class="pricing-grid">
+
+        <!-- Explorer (Free) -->
+        <div class="pricing-card fade-up">
+          <div class="pricing-card-header">
+            <h4>Explorer</h4>
+            <p>Perfect for trying yoga online</p>
+          </div>
+          <div class="pricing-amount">
+            <span class="currency">$</span>
+            <span class="price">0</span>
+            <span class="period">/ 7 days</span>
+          </div>
+          <ul class="pricing-features">
+            <li><span class="check">&#10003;</span> 7-day free trial</li>
+            <li><span class="check">&#10003;</span> 3 group classes</li>
+            <li><span class="check">&#10003;</span> Community access</li>
+            <li><span class="check">&#10003;</span> Basic class recordings</li>
+            <li><span class="check">&#10003;</span> Mobile app access</li>
+          </ul>
+          <a href="#" class="btn btn-secondary">Start Free Trial</a>
+        </div>
+
+        <!-- Practitioner -->
+        <div class="pricing-card featured fade-up">
+          <div class="pricing-popular">Most Popular</div>
+          <div class="pricing-card-header">
+            <h4>Practitioner</h4>
+            <p>For dedicated yogis building a practice</p>
+          </div>
+          <div class="pricing-amount">
+            <span class="currency">$</span>
+            <span class="price" id="practitionerPrice">19</span>
+            <span class="period" id="practitionerPeriod">/ month</span>
+          </div>
+          <ul class="pricing-features">
+            <li><span class="check">&#10003;</span> Unlimited group classes</li>
+            <li><span class="check">&#10003;</span> 4 private sessions / month</li>
+            <li><span class="check">&#10003;</span> Progress tracking</li>
+            <li><span class="check">&#10003;</span> All class recordings</li>
+            <li><span class="check">&#10003;</span> Community access</li>
+            <li><span class="check">&#10003;</span> Priority support</li>
+          </ul>
+          <a href="#" class="btn btn-primary">Get Started</a>
+        </div>
+
+        <!-- Unlimited -->
+        <div class="pricing-card fade-up">
+          <div class="pricing-card-header">
+            <h4>Unlimited</h4>
+            <p>The complete yoga experience</p>
+          </div>
+          <div class="pricing-amount">
+            <span class="currency">$</span>
+            <span class="price" id="unlimitedPrice">39</span>
+            <span class="period" id="unlimitedPeriod">/ month</span>
+          </div>
+          <ul class="pricing-features">
+            <li><span class="check">&#10003;</span> Everything in Practitioner</li>
+            <li><span class="check">&#10003;</span> Unlimited private sessions</li>
+            <li><span class="check">&#10003;</span> Priority booking</li>
+            <li><span class="check">&#10003;</span> Nutrition guidance</li>
+            <li><span class="check">&#10003;</span> Teacher training discount</li>
+            <li><span class="check">&#10003;</span> Exclusive workshops</li>
+          </ul>
+          <a href="#" class="btn btn-secondary">Get Started</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section section-gray">
+    <div class="container text-center">
+      <span class="section-label">FAQ</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-subtitle">Everything you need to know about YogNow plans and billing.</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What happens after my free trial ends?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              After your 7-day free trial, you can choose to subscribe to any paid plan. If you do not subscribe, your account will remain active with limited access. We will never charge you without your consent.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I cancel anytime?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes, absolutely. There are no long-term contracts. You can cancel your subscription at any time from your account settings. Your access continues until the end of your current billing period.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How do private sessions work?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Private sessions are live 1-on-1 video calls with your chosen teacher. You can book them through the schedule page, selecting a time that works for both you and the teacher. Sessions are typically 45-60 minutes.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What equipment do I need?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              All you need is a yoga mat, a device with a camera (phone, tablet, or laptop), and a stable internet connection. Some classes may suggest props like blocks or straps, but they are optional.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Is the annual plan worth it?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              The annual plan saves you 20% compared to monthly billing. If you are committed to building a regular practice, the annual plan offers the best value. Plus, it comes with our 30-day money-back guarantee.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I switch plans later?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes, you can upgrade or downgrade your plan at any time. When upgrading, you will get immediate access to the new features. When downgrading, the change takes effect at the start of your next billing cycle.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Start Your 7-Day Free Trial</h2>
+      <p>Join thousands of yogis practicing live with world-class teachers. No credit card required.</p>
+      <div class="cta-buttons">
+        <a href="#" class="btn btn-white btn-lg">Start Free Trial</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🧘</div>
+            <span>YogNow</span>
+          </a>
+          <p>Your Mat. Your Time. Your Teacher. Connecting you with world-class yoga teachers for live sessions, anytime, anywhere.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Platform</h5>
+          <a href="classes.html">Classes</a>
+          <a href="teachers.html">Teachers</a>
+          <a href="schedule.html">Live Schedule</a>
+          <a href="pricing.html">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="about.html">About Us</a>
+          <a href="teach.html">Teach With Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Support</h5>
+          <a href="contact.html">Help Center</a>
+          <a href="contact.html">FAQ</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 YogNow. All rights reserved. Founded by Hema Raoot.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Facebook">📘</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>
+    function setPricing(mode) {
+      const monthlyBtn = document.getElementById('monthlyBtn');
+      const annualBtn = document.getElementById('annualBtn');
+      const practPrice = document.getElementById('practitionerPrice');
+      const practPeriod = document.getElementById('practitionerPeriod');
+      const unlimPrice = document.getElementById('unlimitedPrice');
+      const unlimPeriod = document.getElementById('unlimitedPeriod');
+
+      if (mode === 'annual') {
+        monthlyBtn.classList.remove('active');
+        annualBtn.classList.add('active');
+        practPrice.textContent = '182';
+        practPeriod.textContent = '/ year';
+        unlimPrice.textContent = '374';
+        unlimPeriod.textContent = '/ year';
+      } else {
+        annualBtn.classList.remove('active');
+        monthlyBtn.classList.add('active');
+        practPrice.textContent = '19';
+        practPeriod.textContent = '/ month';
+        unlimPrice.textContent = '39';
+        unlimPeriod.textContent = '/ month';
+      }
+    }
+  </script>
+</body>
+</html>

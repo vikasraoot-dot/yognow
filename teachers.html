@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Teachers | YogNow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🧘</div>
+        <span>YogNow</span>
+      </a>
+      <div class="nav-links">
+        <a href="classes.html">Classes</a>
+        <a href="teachers.html" class="active">Teachers</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="pricing.html" class="btn btn-secondary btn-sm">Log In</a>
+        <a href="pricing.html" class="btn btn-primary btn-sm nav-cta">Start Free Trial</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">&times;</button>
+    <a href="classes.html">Classes</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="teach.html">Teach With Us</a>
+    <a href="pricing.html" class="btn btn-primary">Start Free Trial</a>
+  </div>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <span class="section-label">Our Teachers</span>
+      <h1 class="section-title">Meet Our World-Class Teachers</h1>
+      <p class="section-subtitle">Certified experts from around the globe, dedicated to guiding your yoga journey with authenticity and care.</p>
+    </div>
+  </section>
+
+  <!-- Filter & Teachers Grid -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="schedule-filters" id="teacherFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="hatha">Hatha</button>
+        <button class="filter-btn" data-filter="vinyasa">Vinyasa</button>
+        <button class="filter-btn" data-filter="ashtanga">Ashtanga</button>
+        <button class="filter-btn" data-filter="yin">Yin</button>
+        <button class="filter-btn" data-filter="kundalini">Kundalini</button>
+        <button class="filter-btn" data-filter="meditation">Meditation</button>
+        <button class="filter-btn" data-filter="prenatal">Prenatal</button>
+      </div>
+
+      <div class="teachers-grid" id="teacherGrid">
+
+        <!-- Hema Raoot - Founder -->
+        <div class="teacher-card fade-up" data-specialty="hatha kundalini meditation" style="border: 2px solid var(--primary);">
+          <div class="teacher-card-img" style="background: linear-gradient(135deg, #7C3AED40, #EC489940);">
+            🙏
+            <span class="teacher-card-badge">Founder</span>
+          </div>
+          <div class="teacher-card-body">
+            <h4>Hema Raoot</h4>
+            <p class="teacher-card-specialty">Hatha, Kundalini, Meditation | India</p>
+            <p>Founder of YogNow and a lifelong student of Patanjali's teachings. With 15+ years of practice, Hema brings authentic Indian yoga philosophy to every session.</p>
+            <div class="teacher-card-footer">
+              <div class="teacher-card-rating">⭐ 4.99</div>
+              <span class="teacher-card-students">3,200+ students</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Teacher 2 -->
+        <div class="teacher-card fade-up" data-specialty="vinyasa ashtanga">
+          <div class="teacher-card-img">
+            👩‍🦰
+            <span class="teacher-card-badge">Top Rated</span>
+          </div>
+          <div class="teacher-card-body">
+            <h4>Sarah Mitchell</h4>
+            <p class="teacher-card-specialty">Vinyasa, Ashtanga | United States</p>
+            <p>Former dancer turned yoga teacher. Sarah's dynamic flows blend athleticism with mindfulness. RYT-500 certified with a decade of teaching experience.</p>
+            <div class="teacher-card-footer">
+              <div class="teacher-card-rating">⭐ 4.95</div>
+              <span class="teacher-card-students">2,800+ students</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Teacher 3 -->
+        <div class="teacher-card fade-up" data-specialty="yin meditation">
+          <div class="teacher-card-img">
+            👨‍🦱
+          </div>
+          <div class="teacher-card-body">
+            <h4>Oliver James</h4>
+            <p class="teacher-card-specialty">Yin, Meditation | United Kingdom</p>
+            <p>A calming presence on the mat, Oliver specializes in restorative practices. His gentle guidance helps students find deep relaxation and inner peace.</p>
+            <div class="teacher-card-footer">
+              <div class="teacher-card-rating">⭐ 4.92</div>
+              <span class="teacher-card-students">1,950+ students</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Teacher 4 -->
+        <div class="teacher-card fade-up" data-specialty="vinyasa kundalini">
+          <div class="teacher-card-img">
+            👩
+          </div>
+          <div class="teacher-card-body">
+            <h4>Priya Sharma</h4>
+            <p class="teacher-card-specialty">Vinyasa, Kundalini | India</p>
+            <p>Born in Rishikesh, the yoga capital of the world. Priya carries forward a family tradition of yoga and Ayurveda spanning three generations.</p>
+            <div class="teacher-card-footer">
+              <div class="teacher-card-rating">⭐ 4.97</div>
+              <span class="teacher-card-students">2,400+ students</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Teacher 5 -->
+        <div class="teacher-card fade-up" data-specialty="hatha prenatal">
+          <div class="teacher-card-img">
+            👩‍🦳
+          </div>
+          <div class="teacher-card-body">
+            <h4>Emma Thompson</h4>
+            <p class="teacher-card-specialty">Hatha, Prenatal | Australia</p>
+            <p>Specializing in prenatal and postnatal yoga, Emma helps mothers-to-be stay strong and centered throughout their journey into parenthood.</p>
+            <div class="teacher-card-footer">
+              <div class="teacher-card-rating">⭐ 4.93</div>
+              <span class="teacher-card-students">1,600+ students</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Teacher 6 -->
+        <div class="teacher-card fade-up" data-specialty="ashtanga vinyasa">
+          <div class="teacher-card-img">
+            🧔
+          </div>
+          <div class="teacher-card-body">
+            <h4>Arjun Nair</h4>
+            <p class="teacher-card-specialty">Ashtanga, Vinyasa | India</p>
+            <p>Trained at the Ashtanga Yoga Research Institute in Mysore. Arjun teaches traditional Ashtanga with precision, patience, and a deep respect for the lineage.</p>
+            <div class="teacher-card-footer">
+              <div class="teacher-card-rating">⭐ 4.96</div>
+              <span class="teacher-card-students">2,100+ students</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Teacher 7 -->
+        <div class="teacher-card fade-up" data-specialty="meditation yin">
+          <div class="teacher-card-img">
+            👨
+          </div>
+          <div class="teacher-card-body">
+            <h4>David Chen</h4>
+            <p class="teacher-card-specialty">Meditation, Yin | United States</p>
+            <p>Mindfulness coach and meditation teacher with a background in neuroscience. David bridges Eastern wisdom with Western science in every session.</p>
+            <div class="teacher-card-footer">
+              <div class="teacher-card-rating">⭐ 4.91</div>
+              <span class="teacher-card-students">1,800+ students</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Teacher 8 -->
+        <div class="teacher-card fade-up" data-specialty="hatha kundalini">
+          <div class="teacher-card-img">
+            👩‍🦱
+          </div>
+          <div class="teacher-card-body">
+            <h4>Sophie Williams</h4>
+            <p class="teacher-card-specialty">Hatha, Kundalini | United Kingdom</p>
+            <p>Sophie's warm teaching style makes complex practices feel accessible. She specializes in helping beginners build a sustainable daily practice.</p>
+            <div class="teacher-card-footer">
+              <div class="teacher-card-rating">⭐ 4.90</div>
+              <span class="teacher-card-students">1,500+ students</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Become a Teacher CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Become a YogNow Teacher</h2>
+      <p>Share your gift with students worldwide. Set your own schedule, earn competitively, and join a community of passionate yoga professionals.</p>
+      <div class="cta-buttons">
+        <a href="teach.html" class="btn btn-white btn-lg">Apply Now</a>
+        <a href="teach.html" class="btn btn-accent btn-lg">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🧘</div>
+            <span>YogNow</span>
+          </a>
+          <p>Your Mat. Your Time. Your Teacher. Connecting you with world-class yoga teachers for live sessions, anytime, anywhere.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Platform</h5>
+          <a href="classes.html">Classes</a>
+          <a href="teachers.html">Teachers</a>
+          <a href="schedule.html">Live Schedule</a>
+          <a href="pricing.html">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="about.html">About Us</a>
+          <a href="teach.html">Teach With Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Support</h5>
+          <a href="contact.html">Help Center</a>
+          <a href="contact.html">FAQ</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 YogNow. All rights reserved. Founded by Hema Raoot.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Facebook">📘</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

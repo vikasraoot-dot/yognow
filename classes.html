@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Yoga Styles | YogNow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🧘</div>
+        <span>YogNow</span>
+      </a>
+      <div class="nav-links">
+        <a href="classes.html" class="active">Classes</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="pricing.html" class="btn btn-secondary btn-sm">Log In</a>
+        <a href="pricing.html" class="btn btn-primary btn-sm nav-cta">Start Free Trial</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">&times;</button>
+    <a href="classes.html">Classes</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="teach.html">Teach With Us</a>
+    <a href="pricing.html" class="btn btn-primary">Start Free Trial</a>
+  </div>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <span class="section-label">Our Classes</span>
+      <h1 class="section-title">Explore Yoga Styles</h1>
+      <p class="section-subtitle">From gentle Yin to powerful Ashtanga, find the practice that speaks to your body, mind, and spirit.</p>
+    </div>
+  </section>
+
+  <!-- Filter & Classes Grid -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="schedule-filters" id="styleFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="hatha">Hatha</button>
+        <button class="filter-btn" data-filter="vinyasa">Vinyasa</button>
+        <button class="filter-btn" data-filter="ashtanga">Ashtanga</button>
+        <button class="filter-btn" data-filter="yin">Yin</button>
+        <button class="filter-btn" data-filter="kundalini">Kundalini</button>
+        <button class="filter-btn" data-filter="meditation">Meditation</button>
+        <button class="filter-btn" data-filter="kids">Kids</button>
+        <button class="filter-btn" data-filter="prenatal">Prenatal</button>
+      </div>
+
+      <div class="styles-grid" id="classGrid">
+
+        <div class="style-card fade-up" data-style="hatha">
+          <div class="style-card-icon">🌿</div>
+          <h4>Hatha Yoga</h4>
+          <p>A gentle introduction to the most basic yoga postures. Hold poses for longer, focusing on alignment, breath, and inner calm.</p>
+          <div class="style-card-meta">
+            <span>⏱ 60 min</span>
+            <span>📊 Beginner</span>
+          </div>
+          <div style="margin-top: 16px;">
+            <a href="schedule.html" class="btn btn-primary btn-sm">Book a Class</a>
+          </div>
+        </div>
+
+        <div class="style-card fade-up" data-style="vinyasa">
+          <div class="style-card-icon">🌊</div>
+          <h4>Vinyasa Flow</h4>
+          <p>Dynamic, flowing sequences that synchronize breath with movement. Build strength, flexibility, and endurance in every session.</p>
+          <div class="style-card-meta">
+            <span>⏱ 50 min</span>
+            <span>📊 Intermediate</span>
+          </div>
+          <div style="margin-top: 16px;">
+            <a href="schedule.html" class="btn btn-primary btn-sm">Book a Class</a>
+          </div>
+        </div>
+
+        <div class="style-card fade-up" data-style="ashtanga">
+          <div class="style-card-icon">🔥</div>
+          <h4>Ashtanga Yoga</h4>
+          <p>A rigorous, structured practice following a specific sequence of postures. Build discipline, strength, and deep body awareness.</p>
+          <div class="style-card-meta">
+            <span>⏱ 75 min</span>
+            <span>📊 Advanced</span>
+          </div>
+          <div style="margin-top: 16px;">
+            <a href="schedule.html" class="btn btn-primary btn-sm">Book a Class</a>
+          </div>
+        </div>
+
+        <div class="style-card fade-up" data-style="yin">
+          <div class="style-card-icon">🌙</div>
+          <h4>Yin Yoga</h4>
+          <p>Slow-paced practice with poses held for 3-5 minutes. Target deep connective tissues, improve flexibility, and cultivate stillness.</p>
+          <div class="style-card-meta">
+            <span>⏱ 60 min</span>
+            <span>📊 All Levels</span>
+          </div>
+          <div style="margin-top: 16px;">
+            <a href="schedule.html" class="btn btn-primary btn-sm">Book a Class</a>
+          </div>
+        </div>
+
+        <div class="style-card fade-up" data-style="kundalini">
+          <div class="style-card-icon">✨</div>
+          <h4>Kundalini Yoga</h4>
+          <p>Awaken your inner energy through a blend of movement, breathing techniques, meditation, and mantra chanting.</p>
+          <div class="style-card-meta">
+            <span>⏱ 60 min</span>
+            <span>📊 Intermediate</span>
+          </div>
+          <div style="margin-top: 16px;">
+            <a href="schedule.html" class="btn btn-primary btn-sm">Book a Class</a>
+          </div>
+        </div>
+
+        <div class="style-card fade-up" data-style="meditation">
+          <div class="style-card-icon">🧘</div>
+          <h4>Meditation</h4>
+          <p>Guided meditation sessions for stress relief, mental clarity, and emotional balance. Perfect for beginners and experienced meditators alike.</p>
+          <div class="style-card-meta">
+            <span>⏱ 30 min</span>
+            <span>📊 All Levels</span>
+          </div>
+          <div style="margin-top: 16px;">
+            <a href="schedule.html" class="btn btn-primary btn-sm">Book a Class</a>
+          </div>
+        </div>
+
+        <div class="style-card fade-up" data-style="kids">
+          <div class="style-card-icon">🧒</div>
+          <h4>Kids Yoga</h4>
+          <p>Fun, playful sessions designed for children ages 5-12. Build coordination, confidence, and mindfulness through engaging poses and games.</p>
+          <div class="style-card-meta">
+            <span>⏱ 30 min</span>
+            <span>📊 Beginner</span>
+          </div>
+          <div style="margin-top: 16px;">
+            <a href="schedule.html" class="btn btn-primary btn-sm">Book a Class</a>
+          </div>
+        </div>
+
+        <div class="style-card fade-up" data-style="prenatal">
+          <div class="style-card-icon">🤰</div>
+          <h4>Prenatal Yoga</h4>
+          <p>Safe, nurturing practice designed for expecting mothers. Ease discomfort, prepare for birth, and connect with your baby.</p>
+          <div class="style-card-meta">
+            <span>⏱ 45 min</span>
+            <span>📊 All Levels</span>
+          </div>
+          <div style="margin-top: 16px;">
+            <a href="schedule.html" class="btn btn-primary btn-sm">Book a Class</a>
+          </div>
+        </div>
+
+        <div class="style-card fade-up" data-style="vinyasa">
+          <div class="style-card-icon">💪</div>
+          <h4>Power Yoga</h4>
+          <p>A fitness-based approach to Vinyasa yoga. Fast-paced, intense sequences that build muscle, torch calories, and boost stamina.</p>
+          <div class="style-card-meta">
+            <span>⏱ 60 min</span>
+            <span>📊 Advanced</span>
+          </div>
+          <div style="margin-top: 16px;">
+            <a href="schedule.html" class="btn btn-primary btn-sm">Book a Class</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Group vs 1-on-1 -->
+  <section class="section section-gray">
+    <div class="container text-center">
+      <span class="section-label">Choose Your Format</span>
+      <h2 class="section-title">Group Classes vs 1-on-1 Sessions</h2>
+      <p class="section-subtitle">Whether you thrive in community or prefer personalized attention, we have the right format for you.</p>
+
+      <div class="features-grid" style="margin-top:48px;">
+        <div class="feature-card">
+          <div class="feature-card-icon">👥</div>
+          <h4>Group Classes</h4>
+          <p>Join live sessions with 5-20 students. Feed off the collective energy, make friends, and enjoy a more affordable way to practice daily.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon">🙋</div>
+          <h4>1-on-1 Private Sessions</h4>
+          <p>Get undivided attention from your teacher. Customized sequences, real-time corrections, and a practice tailored to your body and goals.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon">🏢</div>
+          <h4>Corporate Workshops</h4>
+          <p>Bring yoga to your workplace. We offer tailored group sessions for teams looking to reduce stress and boost productivity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Start Your Practice Today</h2>
+      <p>Try any class free for 7 days. No credit card required. Cancel anytime.</p>
+      <div class="cta-buttons">
+        <a href="pricing.html" class="btn btn-white btn-lg">Start Free Trial</a>
+        <a href="schedule.html" class="btn btn-accent btn-lg">View Schedule</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🧘</div>
+            <span>YogNow</span>
+          </a>
+          <p>Your Mat. Your Time. Your Teacher. Connecting you with world-class yoga teachers for live sessions, anytime, anywhere.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Platform</h5>
+          <a href="classes.html">Classes</a>
+          <a href="teachers.html">Teachers</a>
+          <a href="schedule.html">Live Schedule</a>
+          <a href="pricing.html">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="about.html">About Us</a>
+          <a href="teach.html">Teach With Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Support</h5>
+          <a href="contact.html">Help Center</a>
+          <a href="contact.html">FAQ</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 YogNow. All rights reserved. Founded by Hema Raoot.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Facebook">📘</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

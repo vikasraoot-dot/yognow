@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YogNow - Your Mat. Your Time. Your Teacher.</title>
+  <meta name="description" content="Practice yoga with world-class certified teachers anytime, anywhere. Live 1-on-1 and group sessions across 30+ timezones. Start your free trial today.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🧘</div>
+        <span>YogNow</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="classes.html">Classes</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="pricing.html" class="btn btn-secondary btn-sm nav-cta">Log In</a>
+        <a href="pricing.html" class="btn btn-primary btn-sm nav-cta">Start Free Trial</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <a href="classes.html">Classes</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="teach.html">Teach With Us</a>
+    <a href="about.html">About</a>
+    <a href="pricing.html" class="btn btn-primary">Start Free Trial</a>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse"></span>
+          Live classes available 24/7 across 30+ timezones
+        </div>
+        <h1>Practice Yoga With <span class="highlight">World-Class Teachers</span>, Anytime, Anywhere</h1>
+        <p class="hero-text">
+          Personalized 1-on-1 and group yoga sessions with certified teachers from around the globe.
+          From traditional Hatha to dynamic Vinyasa, find the perfect practice for your journey.
+        </p>
+        <div class="hero-buttons">
+          <a href="#trial" class="btn btn-primary btn-lg">Start 7-Day Free Trial</a>
+          <a href="#schedule" class="btn btn-secondary btn-lg" style="border-color: rgba(255,255,255,0.3); color: #fff;">View Schedule</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <h3>500+</h3>
+            <p>Certified Teachers</p>
+          </div>
+          <div class="hero-stat">
+            <h3>40+</h3>
+            <p>Countries</p>
+          </div>
+          <div class="hero-stat">
+            <h3>50,000+</h3>
+            <p>Sessions Completed</p>
+          </div>
+          <div class="hero-stat">
+            <h3>4.9</h3>
+            <p>Average Rating</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual - Session Card -->
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <div class="hero-card-avatar">🧘‍♀️</div>
+            <div class="hero-card-info">
+              <h4>Hema Raoot</h4>
+              <p>Hatha Yoga Specialist</p>
+            </div>
+          </div>
+          <div class="hero-card-stars">★★★★★</div>
+          <div class="hero-card-session">
+            <p>UPCOMING SESSION</p>
+            <h4>Traditional Hatha Yoga - Foundation Flow</h4>
+            <div class="time">🕐 Starting in 15 minutes</div>
+          </div>
+          <button class="hero-card-btn">Join Session Now</button>
+        </div>
+
+        <!-- Floating Badges -->
+        <div class="floating-badge top-left">
+          <div class="icon green">🟢</div>
+          <div>
+            <strong>Live Now: 23 sessions</strong>
+          </div>
+        </div>
+        <div class="floating-badge bottom-right">
+          <div class="icon amber">⏰</div>
+          <div>
+            <strong>Next class in 5 min</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRUST BAR ========== -->
+  <section class="trust-bar">
+    <div class="container">
+      <span style="color: var(--text-muted-light); font-size: 0.82rem; font-weight: 500; text-transform: uppercase; letter-spacing: 1px;">As featured in</span>
+      <div class="trust-item">
+        <span class="icon">🎵</span> Rolling Stone
+      </div>
+      <div class="trust-item">
+        <span class="icon">📖</span> Yoga Journal
+      </div>
+      <div class="trust-item">
+        <span class="icon">💚</span> Well+Good
+      </div>
+      <div class="trust-item">
+        <span class="icon">📊</span> Forbes
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="section section-white" id="how-it-works">
+    <div class="container text-center">
+      <span class="section-label">How It Works</span>
+      <h2 class="section-title">Your Journey Starts in 4 Simple Steps</h2>
+      <p class="section-subtitle">From choosing your style to stepping on the mat, we have made the process seamless and intuitive.</p>
+      <div class="steps-grid">
+        <div class="step-card fade-up">
+          <div class="step-number">1</div>
+          <h4>Choose Your Style</h4>
+          <p>Browse 8+ yoga styles from traditional Hatha to dynamic Vinyasa, Yin, Kundalini, and more.</p>
+        </div>
+        <div class="step-card fade-up">
+          <div class="step-number">2</div>
+          <h4>Match With Teacher</h4>
+          <p>Our smart matching pairs you with certified teachers based on your goals, level, and preferences.</p>
+        </div>
+        <div class="step-card fade-up">
+          <div class="step-number">3</div>
+          <h4>Book Your Slot</h4>
+          <p>Pick a time that works for you. With 24/7 availability across timezones, there is always a class.</p>
+        </div>
+        <div class="step-card fade-up">
+          <div class="step-number">4</div>
+          <h4>Start Practicing</h4>
+          <p>Join your live session from any device. Get real-time guidance, corrections, and encouragement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== YOGA STYLES ========== -->
+  <section class="section section-gray" id="styles">
+    <div class="container text-center">
+      <span class="section-label">Yoga Styles</span>
+      <h2 class="section-title">Find the Practice That Speaks to You</h2>
+      <p class="section-subtitle">From ancient traditions to modern flows, explore a diverse range of yoga styles taught by specialists.</p>
+      <div class="styles-grid">
+        <div class="style-card fade-up">
+          <div class="style-card-icon">🕉️</div>
+          <h4>Hatha Yoga</h4>
+          <p>Traditional practice based on Patanjali's teachings. Perfect for building a strong foundation with focus on alignment and breath.</p>
+          <div class="style-card-meta">
+            <span>📚 All Levels</span>
+            <span>⏱️ 60 min</span>
+            <span>👥 120+ Teachers</span>
+          </div>
+        </div>
+        <div class="style-card fade-up">
+          <div class="style-card-icon">🌊</div>
+          <h4>Vinyasa Flow</h4>
+          <p>Dynamic, breath-synchronized movement linking poses in a flowing sequence. Build strength and flexibility.</p>
+          <div class="style-card-meta">
+            <span>🔥 Intermediate</span>
+            <span>⏱️ 45-60 min</span>
+            <span>👥 95+ Teachers</span>
+          </div>
+        </div>
+        <div class="style-card fade-up">
+          <div class="style-card-icon">💪</div>
+          <h4>Ashtanga</h4>
+          <p>A rigorous, structured practice following a specific sequence of postures. Ideal for disciplined practitioners.</p>
+          <div class="style-card-meta">
+            <span>🔥 Advanced</span>
+            <span>⏱️ 75 min</span>
+            <span>👥 60+ Teachers</span>
+          </div>
+        </div>
+        <div class="style-card fade-up">
+          <div class="style-card-icon">🌙</div>
+          <h4>Yin Yoga</h4>
+          <p>Slow-paced style with poses held for longer periods. Targets deep connective tissues for flexibility and calm.</p>
+          <div class="style-card-meta">
+            <span>📚 All Levels</span>
+            <span>⏱️ 60 min</span>
+            <span>👥 75+ Teachers</span>
+          </div>
+        </div>
+        <div class="style-card fade-up">
+          <div class="style-card-icon">🔥</div>
+          <h4>Kundalini</h4>
+          <p>Combines postures, breathing techniques, and meditation to awaken energy at the base of the spine.</p>
+          <div class="style-card-meta">
+            <span>📚 All Levels</span>
+            <span>⏱️ 60 min</span>
+            <span>👥 45+ Teachers</span>
+          </div>
+        </div>
+        <div class="style-card fade-up">
+          <div class="style-card-icon">🤰</div>
+          <h4>Prenatal Yoga</h4>
+          <p>Gentle practice designed for expecting mothers. Focus on safe stretching, breathing, and relaxation.</p>
+          <div class="style-card-meta">
+            <span>📚 All Levels</span>
+            <span>⏱️ 45 min</span>
+            <span>👥 40+ Teachers</span>
+          </div>
+        </div>
+        <div class="style-card fade-up">
+          <div class="style-card-icon">🧘</div>
+          <h4>Meditation & Breathwork</h4>
+          <p>Pranayama and guided meditation sessions to calm the mind, reduce stress, and deepen self-awareness.</p>
+          <div class="style-card-meta">
+            <span>📚 All Levels</span>
+            <span>⏱️ 20-45 min</span>
+            <span>👥 85+ Teachers</span>
+          </div>
+        </div>
+        <div class="style-card fade-up">
+          <div class="style-card-icon">👧</div>
+          <h4>Kids Yoga</h4>
+          <p>Fun, playful sessions designed specifically for children and teens. Build body awareness and confidence early.</p>
+          <div class="style-card-meta">
+            <span>📚 Ages 5-17</span>
+            <span>⏱️ 30-45 min</span>
+            <span>👥 55+ Teachers</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED TEACHERS ========== -->
+  <section class="section section-white" id="teachers">
+    <div class="container text-center">
+      <span class="section-label">Featured Teachers</span>
+      <h2 class="section-title">Learn From the World's Best Yoga Teachers</h2>
+      <p class="section-subtitle">Every teacher on YogNow is certified, experienced, and passionate about guiding your practice.</p>
+      <div class="teachers-grid">
+        <!-- Teacher 1: Hema Raoot -->
+        <div class="teacher-card fade-up">
+          <div class="teacher-card-img">
+            🧘‍♀️
+            <span class="teacher-card-badge">Featured</span>
+          </div>
+          <div class="teacher-card-body">
+            <h4>Hema Raoot</h4>
+            <p class="teacher-card-specialty">Hatha Yoga &middot; Patanjali Traditions</p>
+            <p>Founder of YogNow with decades of experience in traditional unheated Hatha Yoga for all ages. Expert in private sessions and corporate wellness.</p>
+            <div class="teacher-card-footer">
+              <div class="teacher-card-rating">★ 4.9</div>
+              <span class="teacher-card-students">2,400+ students</span>
+            </div>
+          </div>
+        </div>
+        <!-- Teacher 2 -->
+        <div class="teacher-card fade-up">
+          <div class="teacher-card-img">
+            🧘‍♂️
+            <span class="teacher-card-badge">Top Rated</span>
+          </div>
+          <div class="teacher-card-body">
+            <h4>Arjun Mehta</h4>
+            <p class="teacher-card-specialty">Vinyasa Flow &middot; Power Yoga</p>
+            <p>Dynamic teacher known for creative sequencing and breath-centered flows. 15+ years of teaching across India and Europe.</p>
+            <div class="teacher-card-footer">
+              <div class="teacher-card-rating">★ 4.9</div>
+              <span class="teacher-card-students">3,100+ students</span>
+            </div>
+          </div>
+        </div>
+        <!-- Teacher 3 -->
+        <div class="teacher-card fade-up">
+          <div class="teacher-card-img">
+            🧘‍♀️
+            <span class="teacher-card-badge">Popular</span>
+          </div>
+          <div class="teacher-card-body">
+            <h4>Sarah Chen</h4>
+            <p class="teacher-card-specialty">Yin Yoga &middot; Meditation</p>
+            <p>Specialist in restorative practices and mindfulness. Combines traditional Chinese medicine knowledge with yoga philosophy.</p>
+            <div class="teacher-card-footer">
+              <div class="teacher-card-rating">★ 4.8</div>
+              <span class="teacher-card-students">1,800+ students</span>
+            </div>
+          </div>
+        </div>
+        <!-- Teacher 4 -->
+        <div class="teacher-card fade-up">
+          <div class="teacher-card-img">
+            🧘‍♂️
+            <span class="teacher-card-badge">New</span>
+          </div>
+          <div class="teacher-card-body">
+            <h4>David Okonkwo</h4>
+            <p class="teacher-card-specialty">Ashtanga &middot; Kundalini</p>
+            <p>Trained in Mysore, India with a focus on the traditional Ashtanga series. Brings energy and discipline to every session.</p>
+            <div class="teacher-card-footer">
+              <div class="teacher-card-rating">★ 4.8</div>
+              <span class="teacher-card-students">950+ students</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY YOGNOW ========== -->
+  <section class="section section-gray" id="features">
+    <div class="container text-center">
+      <span class="section-label">Why YogNow</span>
+      <h2 class="section-title">Everything You Need for Your Yoga Practice</h2>
+      <p class="section-subtitle">We built YogNow to remove every barrier between you and your practice.</p>
+      <div class="features-grid">
+        <div class="feature-card fade-up">
+          <div class="feature-card-icon">🎓</div>
+          <h4>Certified Teachers</h4>
+          <p>Every teacher is verified with recognized certifications. We accept only the top 5% of applicants to ensure quality.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-card-icon">🌍</div>
+          <h4>24/7 Availability</h4>
+          <p>With teachers across 30+ timezones, there is always a live class waiting for you, no matter when you want to practice.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-card-icon">👤</div>
+          <h4>1-on-1 & Groups</h4>
+          <p>Choose private sessions for personalized attention or join group classes for community energy. Both available on demand.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-card-icon">📈</div>
+          <h4>Progress Tracking</h4>
+          <p>Track your sessions, streaks, and milestones. Get insights on your practice habits and celebrate your growth.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-card-icon">🤝</div>
+          <h4>Global Community</h4>
+          <p>Connect with practitioners from 40+ countries. Share experiences, join challenges, and grow together.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-card-icon">💰</div>
+          <h4>Affordable Pricing</h4>
+          <p>Premium yoga instruction at a fraction of in-studio prices. Flexible plans starting from free with no hidden fees.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STATISTICS ========== -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card fade-up">
+          <h3>1M+</h3>
+          <p>Yoga Hours Practiced</p>
+        </div>
+        <div class="stat-card fade-up">
+          <h3>40+</h3>
+          <p>Countries Represented</p>
+        </div>
+        <div class="stat-card fade-up">
+          <h3>500+</h3>
+          <p>Certified Teachers</p>
+        </div>
+        <div class="stat-card fade-up">
+          <h3>97%</h3>
+          <p>Student Satisfaction</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section section-white" id="testimonials">
+    <div class="container text-center">
+      <span class="section-label">Testimonials</span>
+      <h2 class="section-title">What Our Students Say</h2>
+      <p class="section-subtitle">Hear from practitioners around the world who transformed their yoga journey with YogNow.</p>
+      <div class="testimonials-wrapper">
+        <div class="testimonials-track">
+          <div class="testimonial-card fade-up">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"YogNow completely changed how I practice yoga. Having access to a world-class Hatha teacher like Hema at my own schedule is incredible. The 1-on-1 sessions feel so personal."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">AM</div>
+              <div class="testimonial-info">
+                <h5>Ananya Mukherjee</h5>
+                <p>Mumbai, India</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card fade-up">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"As a night-shift nurse, I could never find yoga classes that fit my schedule. With YogNow, I practice at 3 AM with an amazing teacher in India. It has been life-changing for my stress levels."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">JR</div>
+              <div class="testimonial-info">
+                <h5>Jessica Rodriguez</h5>
+                <p>Austin, Texas</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card fade-up">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"My kids look forward to their weekly yoga sessions. The kids yoga teachers are so engaging and make it fun. It has helped my daughter with focus and my son with his sports performance."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">TW</div>
+              <div class="testimonial-info">
+                <h5>Thomas Weber</h5>
+                <p>Berlin, Germany</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING ========== -->
+  <section class="section section-gray" id="pricing">
+    <div class="container text-center">
+      <span class="section-label">Pricing</span>
+      <h2 class="section-title">Simple, Transparent Pricing</h2>
+      <p class="section-subtitle">Start free and upgrade as your practice grows. No hidden fees, cancel anytime.</p>
+      <div class="pricing-grid">
+        <!-- Explorer -->
+        <div class="pricing-card fade-up">
+          <div class="pricing-card-header">
+            <h4>Explorer</h4>
+            <p>Perfect for getting started</p>
+          </div>
+          <div class="pricing-amount">
+            <span class="currency">$</span>
+            <span class="price">0</span>
+            <span class="period">/ 7 days</span>
+          </div>
+          <ul class="pricing-features">
+            <li><span class="check">&#10003;</span> 3 group classes per week</li>
+            <li><span class="check">&#10003;</span> Access to class recordings</li>
+            <li><span class="check">&#10003;</span> Community forum access</li>
+            <li><span class="check">&#10003;</span> Basic progress tracking</li>
+            <li><span class="check">&#10003;</span> 1 free 1-on-1 trial session</li>
+          </ul>
+          <a href="#trial" class="btn btn-secondary">Start Free Trial</a>
+        </div>
+        <!-- Practitioner -->
+        <div class="pricing-card featured fade-up">
+          <div class="pricing-popular">Most Popular</div>
+          <div class="pricing-card-header">
+            <h4>Practitioner</h4>
+            <p>For dedicated yogis</p>
+          </div>
+          <div class="pricing-amount">
+            <span class="currency">$</span>
+            <span class="price">19</span>
+            <span class="period">/ month</span>
+          </div>
+          <ul class="pricing-features">
+            <li><span class="check">&#10003;</span> Unlimited group classes</li>
+            <li><span class="check">&#10003;</span> 4 private 1-on-1 sessions/mo</li>
+            <li><span class="check">&#10003;</span> All yoga styles included</li>
+            <li><span class="check">&#10003;</span> Advanced progress tracking</li>
+            <li><span class="check">&#10003;</span> Priority booking</li>
+            <li><span class="check">&#10003;</span> Class recordings library</li>
+          </ul>
+          <a href="#trial" class="btn btn-primary">Start Free Trial</a>
+        </div>
+        <!-- Unlimited -->
+        <div class="pricing-card fade-up">
+          <div class="pricing-card-header">
+            <h4>Unlimited</h4>
+            <p>For the fully committed</p>
+          </div>
+          <div class="pricing-amount">
+            <span class="currency">$</span>
+            <span class="price">39</span>
+            <span class="period">/ month</span>
+          </div>
+          <ul class="pricing-features">
+            <li><span class="check">&#10003;</span> Everything in Practitioner</li>
+            <li><span class="check">&#10003;</span> Unlimited 1-on-1 sessions</li>
+            <li><span class="check">&#10003;</span> Personalized practice plans</li>
+            <li><span class="check">&#10003;</span> Teacher mentorship program</li>
+            <li><span class="check">&#10003;</span> Family account (up to 4)</li>
+            <li><span class="check">&#10003;</span> Exclusive workshops & retreats</li>
+          </ul>
+          <a href="#trial" class="btn btn-secondary">Start Free Trial</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA SECTION ========== -->
+  <section class="cta-section" id="teach">
+    <div class="container">
+      <h2>Begin Your Yoga Journey Today</h2>
+      <p>Join thousands of practitioners worldwide. Your first 7 days are completely free, with no commitment required.</p>
+      <div class="cta-buttons">
+        <a href="#trial" class="btn btn-white btn-lg">Start 7-Day Free Trial</a>
+        <a href="#schedule" class="btn btn-lg" style="border: 2px solid rgba(255,255,255,0.4); color: #fff;">Explore Classes</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🧘</div>
+            <span>YogNow</span>
+          </a>
+          <p>Connecting yoga teachers with students globally, 24/7. Practice with world-class certified instructors from the comfort of your home. Your mat. Your time. Your teacher.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="about.html">About Us</a>
+          <a href="teach.html">Careers</a>
+          <a href="about.html">Press</a>
+          <a href="about.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Resources</h5>
+          <a href="classes.html">Yoga Styles</a>
+          <a href="teachers.html">Teacher Directory</a>
+          <a href="schedule.html">Class Schedule</a>
+          <a href="pricing.html">FAQ</a>
+          <a href="classes.html">Beginner Guides</a>
+        </div>
+        <div class="footer-col">
+          <h5>Support</h5>
+          <a href="contact.html">Help Center</a>
+          <a href="about.html">Safety</a>
+          <a href="about.html">Terms of Service</a>
+          <a href="about.html">Privacy Policy</a>
+          <a href="teach.html">Teach With Us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 YogNow. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="YouTube">🎬</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

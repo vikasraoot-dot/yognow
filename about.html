@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | YogNow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🧘</div>
+        <span>YogNow</span>
+      </a>
+      <div class="nav-links">
+        <a href="classes.html">Classes</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="pricing.html" class="btn btn-secondary btn-sm">Log In</a>
+        <a href="pricing.html" class="btn btn-primary btn-sm nav-cta">Start Free Trial</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">&times;</button>
+    <a href="classes.html">Classes</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="teach.html">Teach With Us</a>
+    <a href="pricing.html" class="btn btn-primary">Start Free Trial</a>
+  </div>
+
+  <!-- Hero / Founding Story -->
+  <section class="page-header" style="padding-bottom:100px;">
+    <div class="container">
+      <span class="section-label">Our Story</span>
+      <h1 class="section-title">Making Authentic Yoga Accessible to Everyone</h1>
+      <p class="section-subtitle">Born from a passion for Patanjali's teachings and a belief that geography should never limit your practice.</p>
+    </div>
+  </section>
+
+  <!-- Hema's Story -->
+  <section class="section section-white">
+    <div class="container">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;">
+        <div>
+          <span class="section-label">The Founder</span>
+          <h2 class="section-title">Hema Raoot's Journey</h2>
+          <p style="color:var(--text-muted); font-size:0.95rem; line-height:1.8; margin-bottom:20px;">
+            Hema Raoot spent over a decade in the technology industry before a life-changing trip to Rishikesh rekindled her connection to yoga. Growing up in India, yoga was always part of daily life, but it was through deep study of Patanjali's Yoga Sutras that she discovered its transformative power.
+          </p>
+          <p style="color:var(--text-muted); font-size:0.95rem; line-height:1.8; margin-bottom:20px;">
+            She saw a gap: millions of people worldwide wanted authentic yoga instruction but lacked access to qualified teachers. The yoga studios in their cities offered exercise classes, not the holistic practice rooted in thousands of years of tradition.
+          </p>
+          <p style="color:var(--text-muted); font-size:0.95rem; line-height:1.8;">
+            In 2024, Hema founded YogNow with a simple mission: connect every person on Earth with their perfect yoga teacher. Using technology to bridge the distance, YogNow brings the wisdom of India's greatest yoga traditions directly to your living room.
+          </p>
+        </div>
+        <div style="text-align:center;">
+          <div style="width:300px; height:380px; margin:0 auto; background:linear-gradient(135deg, rgba(124,58,237,0.1), rgba(236,72,153,0.1)); border-radius:var(--radius-lg); display:flex; align-items:center; justify-content:center; font-size:8rem;">
+            🙏
+          </div>
+          <h4 style="margin-top:20px;">Hema Raoot</h4>
+          <p style="color:var(--primary); font-size:0.9rem;">Founder & Lead Teacher</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission, Vision, Values -->
+  <section class="section section-gray">
+    <div class="container text-center">
+      <span class="section-label">What Drives Us</span>
+      <h2 class="section-title">Mission, Vision & Values</h2>
+
+      <div class="features-grid" style="margin-top:48px;">
+        <div class="feature-card" style="text-align:center;">
+          <div class="feature-card-icon" style="margin:0 auto 20px;">🎯</div>
+          <h4>Our Mission</h4>
+          <p>Make authentic yoga accessible to every person on the planet, regardless of location, schedule, or experience level.</p>
+        </div>
+        <div class="feature-card" style="text-align:center;">
+          <div class="feature-card-icon" style="margin:0 auto 20px;">🌍</div>
+          <h4>Our Vision</h4>
+          <p>A world where every person is connected with their perfect yoga teacher, building a global community rooted in wellness and wisdom.</p>
+        </div>
+        <div class="feature-card" style="text-align:center;">
+          <div class="feature-card-icon" style="margin:0 auto 20px;">💜</div>
+          <h4>Our Values</h4>
+          <p>Authenticity in every teaching. Accessibility for every student. Community that uplifts. Wellness as a way of life.</p>
+        </div>
+      </div>
+
+      <!-- Values Detail -->
+      <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:24px; margin-top:48px;">
+        <div style="padding:32px 20px; text-align:center;">
+          <div style="font-size:2.5rem; margin-bottom:12px;">🕉️</div>
+          <h4 style="font-size:1rem; margin-bottom:8px;">Authenticity</h4>
+          <p style="color:var(--text-muted); font-size:0.85rem;">Rooted in traditional Indian yoga philosophy and Patanjali's teachings.</p>
+        </div>
+        <div style="padding:32px 20px; text-align:center;">
+          <div style="font-size:2.5rem; margin-bottom:12px;">🌐</div>
+          <h4 style="font-size:1rem; margin-bottom:8px;">Accessibility</h4>
+          <p style="color:var(--text-muted); font-size:0.85rem;">Breaking down barriers of geography, cost, and time to bring yoga to all.</p>
+        </div>
+        <div style="padding:32px 20px; text-align:center;">
+          <div style="font-size:2.5rem; margin-bottom:12px;">🤝</div>
+          <h4 style="font-size:1rem; margin-bottom:8px;">Community</h4>
+          <p style="color:var(--text-muted); font-size:0.85rem;">Building meaningful connections between students and teachers worldwide.</p>
+        </div>
+        <div style="padding:32px 20px; text-align:center;">
+          <div style="font-size:2.5rem; margin-bottom:12px;">🌱</div>
+          <h4 style="font-size:1rem; margin-bottom:8px;">Wellness</h4>
+          <p style="color:var(--text-muted); font-size:0.85rem;">Holistic well-being encompassing body, mind, and spirit in every session.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="section section-white">
+    <div class="container text-center">
+      <span class="section-label">Our Team</span>
+      <h2 class="section-title">The People Behind YogNow</h2>
+      <p class="section-subtitle">A small, passionate team building the future of yoga education.</p>
+
+      <div class="teachers-grid" style="margin-top:48px; max-width:900px; margin-inline:auto;">
+
+        <div class="teacher-card fade-up" style="border:2px solid var(--primary);">
+          <div class="teacher-card-img" style="background:linear-gradient(135deg, #7C3AED40, #EC489940);">
+            🙏
+            <span class="teacher-card-badge">Founder</span>
+          </div>
+          <div class="teacher-card-body">
+            <h4>Hema Raoot</h4>
+            <p class="teacher-card-specialty">Founder & CEO</p>
+            <p>Former tech professional turned yoga visionary. Hema leads YogNow with the wisdom of Patanjali and the precision of Silicon Valley.</p>
+          </div>
+        </div>
+
+        <div class="teacher-card fade-up">
+          <div class="teacher-card-img">
+            👨‍💻
+          </div>
+          <div class="teacher-card-body">
+            <h4>Raj Kapoor</h4>
+            <p class="teacher-card-specialty">CTO</p>
+            <p>Building the platform that powers seamless live yoga sessions across 50+ countries. 12 years of experience in real-time video technology.</p>
+          </div>
+        </div>
+
+        <div class="teacher-card fade-up">
+          <div class="teacher-card-img">
+            👩‍🎨
+          </div>
+          <div class="teacher-card-body">
+            <h4>Maya Santos</h4>
+            <p class="teacher-card-specialty">Head of Community</p>
+            <p>Connecting students and teachers worldwide. Maya ensures every interaction on YogNow feels personal, welcoming, and meaningful.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card fade-up">
+          <h3>10K+</h3>
+          <p>Active Students</p>
+        </div>
+        <div class="stat-card fade-up">
+          <h3>200+</h3>
+          <p>Certified Teachers</p>
+        </div>
+        <div class="stat-card fade-up">
+          <h3>50+</h3>
+          <p>Countries Reached</p>
+        </div>
+        <div class="stat-card fade-up">
+          <h3>24/7</h3>
+          <p>Live Classes Available</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Join the YogNow Community</h2>
+      <p>Be part of a global movement making authentic yoga accessible to everyone, everywhere.</p>
+      <div class="cta-buttons">
+        <a href="pricing.html" class="btn btn-white btn-lg">Start Free Trial</a>
+        <a href="teach.html" class="btn btn-accent btn-lg">Teach With Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🧘</div>
+            <span>YogNow</span>
+          </a>
+          <p>Your Mat. Your Time. Your Teacher. Connecting you with world-class yoga teachers for live sessions, anytime, anywhere.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Platform</h5>
+          <a href="classes.html">Classes</a>
+          <a href="teachers.html">Teachers</a>
+          <a href="schedule.html">Live Schedule</a>
+          <a href="pricing.html">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="about.html">About Us</a>
+          <a href="teach.html">Teach With Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Support</h5>
+          <a href="contact.html">Help Center</a>
+          <a href="contact.html">FAQ</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 YogNow. All rights reserved. Founded by Hema Raoot.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Facebook">📘</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
